@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: spring-ai-rag-langchain4j-service-demo
+  threads:
+    virtual:
+      enabled: true   # LLM calls are I/O-bound: virtual threads keep Tomcat cheap under load
+
+app:
+  ai:
+    base-url: https://openrouter.ai/api/v1 # We can use any provider as we want.
+    api-key: ${OPEN_ROUTE_API_KEY}
+    chat-model: openrouter/free
+    embedding-model: nvidia/nemotron-3.5-embed-1b:free
+    temperature: 0.2
+    ingest-on-startup: true
+    rag:
+      max-results: 4
+      min-score: 0.5
+      chunk-size: 500
+      chunk-overlap: 50
+    cache:
+      max-size: 10000
+      ttl: 1h
+  pgvector:
+    host: ${PGVECTOR_HOST:localhost}
+    port: ${PGVECTOR_PORT:5432}
+    database: ${PGVECTOR_DB:knowledge}
+    user: ${PGVECTOR_USER:postgres}
+    password: ${PGVECTOR_PASSWORD:postgres}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus,metrics
+
+langchain4j:
+  pgvector:
+    dimension: 2048

@@ -1,0 +1,11 @@
+Remote Work Policy - Version 2.1
+
+1. Eligibility. Employees who have completed their probation period may work remotely up to three days per week with manager approval.
+
+2. Equipment. The company provides a laptop and a monitor. Employees must use the company VPN when accessing internal systems.
+
+3. Core hours. Remote employees must be available between 10:00 and 16:00 in their local time zone.
+
+4. Security. Company data must not be stored on personal devices. Public Wi-Fi may only be used together with the VPN.
+
+5. Working abroad. Working from another country for more than 14 days per year requires written approval from HR and Legal.

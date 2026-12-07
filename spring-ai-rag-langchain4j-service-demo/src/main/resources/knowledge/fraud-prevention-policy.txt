@@ -1,0 +1,11 @@
+Fraud Prevention Policy - Version 5.2
+
+1. Scope. This policy applies to all card, transfer and online banking transactions processed by the bank.
+
+2. Automatic alerts. Any transaction above USD 10,000 involving a high-risk country must raise an alert for manual review.
+
+3. Behavioural signals. A login or payment from an unfamiliar device in a previously unseen country is a strong fraud indicator, even when the amount is below the alert threshold.
+
+4. Escalation. HIGH risk assessments must be escalated to the fraud operations team within 15 minutes. MEDIUM risk assessments require customer confirmation by a secondary channel.
+
+5. Records. All assessments and the evidence used must be retained for 7 years.
